@@ -1,0 +1,6 @@
+{
+  "name": "Elemental Craft Studio",
+  "description": "アバター伝説の元素をモチーフにしたマインクラフト統合版PvPアドオン制作スタジオ。5つの個性的な3Dアニメーション能力をリアルタイム確認・調整し、そのまま遊べる.mcaddon / .mcpackを書き出せます。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
